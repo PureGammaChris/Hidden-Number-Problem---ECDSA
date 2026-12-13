@@ -7,6 +7,10 @@ when cryptographic assumptions are violated (e.g. nonce reuse).
 This crate is for educational and research purposes only.
 Do NOT use in production systems.
 
+Never try to recover someone else's private key. Public access to data does
+not grant permission to access a wallet or account. If you come across an
+exposed secret, do not test it or paste it into a website.
+
 ## Protect sensitive information
 
 Never post private keys, recovery phrases, wallet backups, or credentials in
